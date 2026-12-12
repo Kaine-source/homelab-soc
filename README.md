@@ -19,4 +19,4 @@ Python, FastMCP, Docker Compose, Starlette, Microsoft Graph, Tailscale and ntfy.
 
 This branch demonstrates how ChatGPT can work directly with a GitHub repository.
 
-Thanks for watching
+Thanks so much for watching
